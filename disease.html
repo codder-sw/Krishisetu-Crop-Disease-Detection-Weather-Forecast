@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Disease Detection | Krishi setu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="disease.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="Assets/logo_krishisetu .png" alt="Krishi setu Logo">
+                <h1>Krishi setu</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="weather.html">Weather</a></li>
+                    <li><a href="disease.html" class="active">Disease Detection</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="disease-hero">
+        <div class="container">
+            <h2>Crop Disease Detection</h2>
+            <p>Upload images of your crops to detect diseases and get treatment recommendations</p>
+        </div>
+    </section>
+
+    <section class="disease-detection">
+        <div class="container">
+            <div class="detection-container">
+                <div class="upload-section">
+                    <div class="upload-box" id="upload-box">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Upload Crop Image</h3>
+                        <p>Drag & drop image here or click to browse</p>
+                        <input type="file" id="image-upload" accept="image/*">
+                    </div>
+                    <div class="crop-selector">
+                        <label for="crop-type">Select Crop Type:</label>
+                        <select id="crop-type">
+                            <option value="">Auto Detect</option>
+                            <option value="soybean">Soybean</option>
+                            <option value="wheat">Wheat</option>
+                            <option value="maize">Maize</option>
+                            <option value="rice">Rice</option>
+                            <option value="sugarcane">Sugarcane</option>
+                        </select>
+                    </div>
+                    <button id="analyze-btn" class="btn" disabled>Analyze Image</button>
+                </div>
+
+                <div class="result-section">
+                    <div class="result-placeholder" id="result-placeholder">
+                        <i class="fas fa-leaf"></i>
+                        <p>Analysis results will appear here</p>
+                    </div>
+                    <div class="result-content" id="result-content" style="display: none;">
+                        <h3>Detection Results</h3>
+                        <div class="result-grid">
+                            <div class="image-preview">
+                                <img id="preview-image" src="#" alt="Uploaded Image">
+                            </div>
+                            <div class="result-details">
+                                <div class="disease-info">
+                                    <h4 id="disease-name">Disease Name</h4>
+                                    <p id="disease-confidence">Confidence: 95%</p>
+                                    <p id="crop-type-result">Crop: Wheat</p>
+                                </div>
+                                <div class="symptoms">
+                                    <h5>Symptoms:</h5>
+                                    <p id="disease-symptoms">Yellowing of leaves, brown spots, stunted growth</p>
+                                </div>
+                                <div class="treatment">
+                                    <h5>Recommended Treatment:</h5>
+                                    <ul id="treatment-list">
+                                        <li>Apply fungicide X every 7 days</li>
+                                        <li>Remove and destroy infected plants</li>
+                                        <li>Improve air circulation</li>
+                                    </ul>
+                                </div>
+                                <div class="prevention">
+                                    <h5>Prevention Tips:</h5>
+                                    <ul id="prevention-list">
+                                        <li>Use disease-resistant varieties</li>
+                                        <li>Practice crop rotation</li>
+                                        <li>Avoid overhead watering</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="common-diseases">
+        <div class="container">
+            <h2>Common Crop Diseases</h2>
+            <div class="disease-grid">
+                <div class="disease-card">
+                    <img src="Assets/Soybean rust image.jpeg" alt="Soybean Rust">
+                    <h3>Soybean Rust</h3>
+                    <p>Fungal disease causing reddish-brown pustules on leaves.</p>
+                    <!-- <button class="btn btn-small">Learn More</button> -->
+                    <a href="soybean-rust-details.html" class="btn btn-small">Learn more</a>
+                </div>
+                <div class="disease-card">
+                    <img src="Assets/Wheat Rust -image.jpeg" alt="Wheat Rust">
+                    <h3>Wheat Rust</h3>
+                    <p>Fungal disease causing reddish-brown pustules on leaves and stems.</p>
+                    <!-- <button class="btn btn-small">Learn More</button> -->
+                    <a href="wheat-rust-details.html" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="disease-card">
+                    <img src="Assets/Corn stunt-image.jpeg" alt="Maize Stunt Disease">
+                    <h3>Maize Stunt Disease</h3>
+                    <p>Viral illness causing stunting and yellowing of the maize plant.</p>
+                    <!-- <button class="btn btn-small">Learn More</button> -->
+                    <a href="maize-stunt-details.html" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="disease-card">
+                    <img src="Assets/Rice blast fungal - image.jpeg" alt="Rice Blast">
+                    <h3>Rice Blast</h3>
+                    <p>Fungal disease causing diamond-shaped lesions with gray centers.</p>
+                    <!-- <button class="btn btn-small">Learn More</button> -->
+                     <a href="rice-blast-details.html" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="disease-card">
+                    <img src="Assets/Sugarcane disease - image.jpeg" alt="Sugarcane Red Rot">
+                    <h3>Sugarcane Red Rot</h3>
+                    <p>Fungal disease causing a red color inside the stalk with a sour smell.</p>
+                    <!-- <button class="btn btn-small">Learn More</button> -->
+                     <a href="sugarcane-red-rot-details.html" class="btn btn-small">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+   <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About Krishsetu</h3>
+                    <p>Krishsetu is a bridge connecting tradition with technology to empower farmers with smarter tools for a better harvest and a sustainable future.</p>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="weather.html">Weather</a></li>
+                        <li><a href="disease.html">Disease Detection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@krishisetu.com</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="project-info">
+                    This project is made for Project Exhibition for academic purposes.<br>
+                    Team No: 50 | Team Members: Nikilesh, Suryansh Yadav, Shivam Waghule, Rajat Verma, Kashish Kale
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="disease.js"></script>
+</body>
+</html>
